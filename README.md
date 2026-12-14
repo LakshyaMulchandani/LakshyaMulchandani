@@ -56,21 +56,8 @@ I'm a B.Tech student in **Mathematics and Scientific Computing** at **ABV-IIITM 
 
 ---
 
-### 📊 GitHub Stats & Activity Graphs
+### 📊 GitHub Stats & Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LakshyaMulchandani&show_icons=true&theme=tokyonight" alt="Lakshya's GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=LakshyaMulchandani&theme=tokyonight" alt="Lakshya's GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LakshyaMulchandani&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-#### 📈 Contribution Activity Graph
-
-<p align="center">
-  <a href="https://github.com/LakshyaMulchandani">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshyaMulchandani&theme=tokyo-night&area=true" alt="Lakshya's GitHub Activity Graph" />
-  </a>
+  <img src="https://raw.githubusercontent.com/LakshyaMulchandani/LakshyaMulchandani/main/github-metrics.svg" alt="Lakshya's GitHub Metrics and Activity Graph" />
 </p>
