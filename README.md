@@ -61,3 +61,17 @@ I'm a B.Tech student in **Mathematics and Scientific Computing** at **ABV-IIITM 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LakshyaMulchandani/LakshyaMulchandani/main/github-metrics.svg" alt="Lakshya's GitHub Metrics and Activity Graph" />
 </p>
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LakshyaMulchandani/LakshyaMulchandani/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LakshyaMulchandani/LakshyaMulchandani/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/LakshyaMulchandani/LakshyaMulchandani/output/github-contribution-grid-snake.svg" />
+</picture>
+
+### 🧠 Competitive Programming Stats
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/LakshyaIIITM?theme=tokyonight&font=Fira%20Code&ext=heatmap" alt="Lakshya's LeetCode Stats" />
+</p>
