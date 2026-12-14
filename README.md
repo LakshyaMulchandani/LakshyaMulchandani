@@ -60,7 +60,7 @@ I'm a B.Tech student in **Mathematics and Scientific Computing** at **ABV-IIITM 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=LakshyaMulchandani&show_icons=true&theme=tokyonight" alt="Lakshya's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LakshyaMulchandani&theme=tokyonight" alt="Lakshya's GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=LakshyaMulchandani&theme=tokyonight" alt="Lakshya's GitHub streak" />
 </p>
 
 <p align="center">
@@ -68,4 +68,9 @@ I'm a B.Tech student in **Mathematics and Scientific Computing** at **ABV-IIITM 
 </p>
 
 #### 📈 Contribution Activity Graph
-[![Lakshya's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LakshyaMulchandani&theme=tokyo-night&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+<p align="center">
+  <a href="https://github.com/LakshyaMulchandani">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshyaMulchandani&theme=tokyo-night&area=true" alt="Lakshya's GitHub Activity Graph" />
+  </a>
+</p>
